@@ -1,16 +1,14 @@
 import React from 'react'
-import { Route, Routes } from 'react-router-dom'
-import Page from './Abdulaziz/Page'
+import AbdulazizPage from './Abdulaziz/Page'
+import BonuPage from './Bonu/Page'
 
 const App = () => {
   return (
     <div>
-      <Page />
-      <Routes>
-        <Route />
-      </Routes>
+      <AbdulazizPage />
+      <BonuPage />
     </div>
   )
 }
 
-export default App
+export default App;
