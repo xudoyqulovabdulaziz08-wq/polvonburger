@@ -1,7 +1,7 @@
 
 import React from "react";
 
-export default function PolvonBurgerPoster() {
+const Polvonbonu = () => {
   const products = [
     { name: "Mini", price: "10 000" },
     { name: "Karalevskiy", price: "15 000" },
@@ -31,9 +31,8 @@ export default function PolvonBurgerPoster() {
 
       {/* Full screen container */}
       <section className="relative min-h-screen w-full flex items-center justify-center px-4 py-8 sm:px-6 lg:px-10 xl:px-16">
-
         {/* Background */}
-        <div className="absolute inset-0 bg-gradient-to-br from-[#171717] via-[#080808] to-black" />
+        <div className="absolute inset-0 bg-[#000000]" />
 
         {/* Background watermark */}
         <div className="absolute top-5 right-5 sm:right-12 pointer-events-none select-none opacity-[0.035] -rotate-6 text-right">
@@ -47,13 +46,10 @@ export default function PolvonBurgerPoster() {
 
         {/* Main content */}
         <div className="relative z-10 w-full max-w-[1600px] mx-auto grid grid-cols-1 lg:grid-cols-2 items-center gap-8 lg:gap-12 xl:gap-16">
-
           {/* LEFT SIDE */}
           <div className="w-full flex flex-col justify-between items-center lg:items-start gap-8">
-
             {/* Hot dog image */}
             <div className="relative w-full max-w-[750px] mx-auto lg:mx-0">
-
               <div className="absolute inset-5 bg-amber-400/10 blur-3xl rounded-full" />
 
               <img
@@ -97,22 +93,23 @@ export default function PolvonBurgerPoster() {
 
           {/* RIGHT SIDE */}
           <div className="w-full flex flex-col items-center justify-center lg:pl-4 xl:pl-8">
-
             {/* Title */}
             <div className="text-center w-full mb-5 sm:mb-7">
-
-              <h2 className="
+              <h2
+                className="
                 font-script
                 text-5xl sm:text-6xl md:text-7xl lg:text-7xl xl:text-8xl
                 text-amber-400
                 -rotate-6
                 leading-none
                 drop-shadow-lg
-              ">
+              "
+              >
                 Klassik
               </h2>
 
-              <h1 className="
+              <h1
+                className="
                 font-anton
                 text-6xl sm:text-7xl md:text-8xl xl:text-[110px]
                 text-white
@@ -123,18 +120,21 @@ export default function PolvonBurgerPoster() {
                 leading-none
                 drop-shadow-xl
                 whitespace-nowrap
-              ">
+              "
+              >
                 XOT-DOG
               </h1>
 
-              <div className="
+              <div
+                className="
                 w-[75%] max-w-[430px]
                 h-2 sm:h-2.5
                 bg-amber-400
                 rounded-full
                 mx-auto mt-3
                 -rotate-2
-              " />
+              "
+              />
             </div>
 
             {/* Subtitle */}
@@ -149,16 +149,16 @@ export default function PolvonBurgerPoster() {
             </div>
 
             {/* Products and prices */}
-            <div className="
+            <div
+              className="
               w-full max-w-xl
               flex items-center justify-center
               gap-4 sm:gap-6 md:gap-8
               mt-4 sm:mt-6
-            ">
-
+            "
+            >
               {/* Product buttons */}
               <div className="flex flex-col gap-4 flex-1">
-
                 {products.map((product) => (
                   <button
                     key={product.name}
@@ -194,7 +194,6 @@ export default function PolvonBurgerPoster() {
                     </span>
                   </button>
                 ))}
-
               </div>
 
               {/* Divider */}
@@ -202,7 +201,6 @@ export default function PolvonBurgerPoster() {
 
               {/* Prices */}
               <div className="flex flex-col gap-5 sm:gap-6 text-right shrink-0">
-
                 {products.map((product) => (
                   <div
                     key={product.name}
@@ -221,13 +219,12 @@ export default function PolvonBurgerPoster() {
                     </span>
                   </div>
                 ))}
-
               </div>
             </div>
-
           </div>
         </div>
       </section>
     </main>
   );
 }
+export default Polvonbonu
