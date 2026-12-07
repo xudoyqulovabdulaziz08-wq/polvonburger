@@ -1,6 +1,7 @@
 import React from 'react'
 import { Route, Routes } from 'react-router-dom'
-import Page from './Abdulaziz/Page'
+import Page from './Xayrulla/Page'
+
 
 const App = () => {
   return (
