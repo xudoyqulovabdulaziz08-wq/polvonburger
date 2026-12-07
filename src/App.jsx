@@ -1,32 +1,29 @@
-import React from 'react'
-import { Route, Routes } from 'react-router-dom'
-<<<<<<< HEAD
-import Page from './Xayrulla/Page'
 
-
-=======
+import React from "react";
 import Manzil from './Abdulaziz/Manzil'
 import Navbar from './Xushnud/Navbar'
 import Home from  './Xushnud/Home'
 import Polvonbonu from './Bonu/Polvonbonu'
 import Footer from './Nafisa/Footer'
 import WhyUs from './Elnur/WhyUs'
->>>>>>> 45324cd123381556bfe146fe550aa4564c078f67
+import Preloader from "./components/Preloader";
+import Menu from "./Xayrulla/Menu";
+
 const App = () => {
   return (
-    <div>
+
+    <div className="min-h-screen bg-black text-white overflow-x-clip">
+      <Preloader />
       <Navbar />
-      <Home/>
-      <Polvonbonu/>
-      < Manzil />
-      < WhyUs />
-      < Footer />
-      
-      <Routes>
-        <Route />
-      </Routes>
+      <Home />
+      <Polvonbonu />
+      <Menu />
+      <Manzil />
+      <WhyUs />
+      <Footer />
+
     </div>
-  )
-}
+  );
+};
 
 export default App;

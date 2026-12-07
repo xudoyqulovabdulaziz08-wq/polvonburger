@@ -8,29 +8,14 @@ const Polvonbonu = () => {
   ];
 
   return (
-    <main className="min-h-screen w-full bg-[#000000] text-white font-sans overflow-hidden">
-      <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600&family=Montserrat:ital,wght@0,600;0,700;0,900;1,800;1,900&family=Yellowtail&display=swap');
 
-        .font-script {
-          font-family: 'Yellowtail', cursive;
-        }
-
-        .font-anton {
-          font-family: 'Anton', sans-serif;
-        }
-
-        .font-hand {
-          font-family: 'Caveat', cursive;
-        }
-
-        .font-mont {
-          font-family: 'Montserrat', sans-serif;
-        }
-      `}</style>
-
+    <section
+      id="offers"
+      className="relative w-full bg-[#000000] text-white font-sans overflow-hidden"
+    >
       {/* Full screen container */}
-      <section className="relative min-h-screen w-full flex items-center justify-center px-4 py-8 sm:px-6 lg:px-10 xl:px-16">
+      <div className="relative min-h-[calc(100vh-5rem)] lg:min-h-[85vh] w-full flex items-center justify-center px-4 py-12 sm:px-6 lg:px-10 xl:px-16">
+
         {/* Background */}
         <div className="absolute inset-0 bg-[#000000]" />
 
@@ -111,7 +96,9 @@ const Polvonbonu = () => {
               <h1
                 className="
                 font-anton
-                text-6xl sm:text-7xl md:text-8xl xl:text-[110px]
+
+                text-5xl min-[400px]:text-6xl sm:text-7xl md:text-8xl xl:text-[110px] 2xl:text-[130px]
+
                 text-white
                 tracking-wide
                 uppercase
@@ -119,7 +106,9 @@ const Polvonbonu = () => {
                 -mt-2
                 leading-none
                 drop-shadow-xl
-                whitespace-nowrap
+
+                sm:whitespace-nowrap
+
               "
               >
                 XOT-DOG
@@ -141,7 +130,9 @@ const Polvonbonu = () => {
             <div className="flex items-center gap-3 w-full max-w-xl my-4 sm:my-6">
               <div className="h-px bg-neutral-600 flex-1" />
 
-              <p className="font-mont font-bold italic text-neutral-300 text-xs sm:text-sm md:text-base text-center whitespace-nowrap">
+
+              <p className="font-mont font-bold italic text-neutral-300 text-xs sm:text-sm md:text-base text-center sm:whitespace-nowrap">
+
                 Oddiy, lekin har doim mazali!
               </p>
 
@@ -158,17 +149,18 @@ const Polvonbonu = () => {
             "
             >
               {/* Product buttons */}
-              <div className="flex flex-col gap-4 flex-1">
+
+              <div className="flex flex-col gap-3 sm:gap-4 flex-1 min-w-0">
                 {products.map((product) => (
-                  <button
+                  <a
                     key={product.name}
-                    type="button"
+                    href="#manzil"
                     className="
                       group
                       w-full
-                      flex items-center gap-3 sm:gap-4
-                      px-4 sm:px-6
-                      py-3 sm:py-4
+                      flex items-center gap-2.5 sm:gap-4
+                      px-3.5 sm:px-6
+                      py-2.5 sm:py-4
                       rounded-full
                       border border-amber-400/80
                       bg-neutral-900/70
@@ -183,30 +175,38 @@ const Polvonbonu = () => {
                     "
                   >
                     {/* Burger icon */}
-                    <div className="w-7 h-6 flex flex-col justify-between py-0.5 shrink-0">
-                      <div className="w-full h-2 border-2 border-amber-400 group-hover:border-black rounded-t-full transition-colors" />
+
+                    <div className="w-6 h-5 sm:w-7 sm:h-6 flex flex-col justify-between py-0.5 shrink-0">
+                      <div className="w-full h-1.5 sm:h-2 border-2 border-amber-400 group-hover:border-black rounded-t-full transition-colors" />
+
                       <div className="w-full h-0.5 bg-amber-400 group-hover:bg-black rounded-full transition-colors" />
                       <div className="w-full h-1.5 border-2 border-amber-400 group-hover:border-black rounded-b-md transition-colors" />
                     </div>
 
-                    <span className="font-mont font-bold italic text-base sm:text-lg md:text-xl">
+
+                    <span className="font-mont font-bold italic text-sm min-[400px]:text-base sm:text-lg md:text-xl truncate">
                       {product.name}
                     </span>
-                  </button>
+                  </a>
+
                 ))}
               </div>
 
               {/* Divider */}
-              <div className="w-0.5 h-28 sm:h-32 bg-amber-400 rounded-full shrink-0" />
+
+              <div className="w-0.5 h-24 sm:h-32 bg-amber-400 rounded-full shrink-0" />
 
               {/* Prices */}
-              <div className="flex flex-col gap-5 sm:gap-6 text-right shrink-0">
+              <div className="flex flex-col gap-4 sm:gap-6 text-right shrink-0">
+
                 {products.map((product) => (
                   <div
                     key={product.name}
                     className="
                       font-anton italic
-                      text-2xl sm:text-3xl md:text-4xl xl:text-5xl
+
+                      text-xl min-[400px]:text-2xl sm:text-3xl md:text-4xl xl:text-5xl
+
                       text-amber-400
                       tracking-wide
                       whitespace-nowrap
@@ -214,7 +214,9 @@ const Polvonbonu = () => {
                   >
                     {product.price}
 
-                    <span className="font-mont text-sm sm:text-lg md:text-xl font-bold ml-1">
+
+                    <span className="font-mont text-xs sm:text-lg md:text-xl font-bold ml-1">
+
                       so‘m
                     </span>
                   </div>
@@ -223,8 +225,10 @@ const Polvonbonu = () => {
             </div>
           </div>
         </div>
-      </section>
-    </main>
+
+      </div>
+    </section>
+
   );
 }
 export default Polvonbonu

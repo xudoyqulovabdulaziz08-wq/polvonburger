@@ -22,9 +22,14 @@ const Manzil = () => {
   const phoneNumber = "+998 33 965 30 33";
 
   return (
-    <section className="relative w-full overflow-hidden bg-[#080808] px-4 py-10 text-white sm:px-6 sm:py-14 md:px-8 md:py-16 lg:px-10 lg:py-20 xl:px-12">
-      <div className="pointer-events-none absolute inset-0 overflow-hidden">
-        <div className="absolute -left-20 -top-20 h-64 w-64 rounded-full bg-yellow-500/5 blur-[100px]" />
+
+    <section
+      id="manzil"
+      className="relative w-full overflow-hidden bg-black px-4 py-10 text-white sm:px-6 sm:py-14 md:px-8 md:py-16 lg:px-10 lg:py-20 xl:px-12"
+    >
+      <div className="pointer-events-none">
+        <div className="absolute -left-20 -top-20 h-64 w-64  blur-[100px]" />
+
         <div className="absolute -bottom-20 right-0 h-72 w-72 rounded-full bg-yellow-500/5 blur-[100px]" />
 
         <div className="absolute right-4 top-8 rotate-12 text-7xl font-black text-white/[0.025] sm:right-10 sm:text-9xl">
@@ -36,7 +41,9 @@ const Manzil = () => {
         </div>
       </div>
 
-      <div className="relative mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-9 sm:gap-10 md:gap-12 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-10 xl:gap-14">
+
+      <div className="relative mx-auto grid w-full max-w-7xl 2xl:max-w-[1650px] grid-cols-1 items-center gap-9 sm:gap-10 md:gap-12 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-10 xl:gap-14">
+
         <div className="flex min-w-0 flex-col">
           <div className="mb-7 sm:mb-8">
             <div className="flex items-center gap-3 sm:gap-4">
@@ -117,10 +124,21 @@ const Manzil = () => {
 
           <div className="mt-7 flex w-full flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap">
             <a
+
+              href={`tel:${phoneNumber.replace(/\s/g, "")}`}
+              className="group flex min-h-12 w-full items-center justify-center gap-2.5 rounded-full bg-yellow-400 px-5 py-3 text-sm font-bold text-black transition-colors hover:bg-yellow-300 sm:w-auto sm:text-base"
+            >
+              <FaPhone className="shrink-0 text-sm" />
+
+              <span>Buyurtma uchun qo‘ng‘iroq</span>
+            </a>
+
+            <a
               href={directionsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex min-h-12 w-full items-center justify-center gap-2.5 rounded-full bg-yellow-400 px-4 py-3 text-sm font-bold text-black transition-colors hover:bg-yellow-300 sm:w-auto sm:justify-start sm:px-5 sm:text-base"
+              className="group flex min-h-12 w-full items-center justify-center gap-2.5 rounded-full border border-yellow-400 px-4 py-3 text-sm font-bold text-yellow-400 transition-colors hover:bg-yellow-400 hover:text-black sm:w-auto sm:justify-start sm:px-5 sm:text-base"
+
             >
               <FaPaperPlane className="shrink-0 text-base" />
 

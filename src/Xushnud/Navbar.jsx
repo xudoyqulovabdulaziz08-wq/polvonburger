@@ -69,7 +69,9 @@ const Navbar = () => {
         <div className="hidden lg:block h-12 w-px bg-gray-700 mx-3 xl:mx-5" />
 
         <a
-          href="#order"
+
+          href="#manzil"
+
           className="hidden lg:flex shrink-0 items-center gap-2 xl:gap-3 rounded-full bg-yellow-500 px-4 xl:px-7 py-3 xl:py-4 font-bold text-black transition-all duration-300 hover:bg-yellow-400 hover:shadow-lg hover:shadow-yellow-500/30 active:scale-95"
         >
           <FaShoppingCart className="text-base xl:text-lg" />
@@ -81,7 +83,9 @@ const Navbar = () => {
 
         <div className="flex lg:hidden items-center gap-2 sm:gap-3">
           <a
-            href="#order"
+
+            href="#manzil"
+
             aria-label="Buyurtma berish"
             className="flex h-11 w-11 sm:h-12 sm:w-12 items-center justify-center rounded-full bg-yellow-500 text-black transition-all duration-300 hover:bg-yellow-400 active:scale-95"
           >
@@ -134,7 +138,9 @@ const Navbar = () => {
           })}
 
           <a
-            href="#order"
+
+            href="#manzil"
+
             onClick={closeMenu}
             className="mt-2 flex items-center justify-center gap-3 rounded-xl bg-yellow-500 px-5 py-4 font-bold text-black transition-all duration-300 hover:bg-yellow-400 active:scale-[0.98]"
           >
@@ -148,4 +154,6 @@ const Navbar = () => {
   );
 };
 
+
 export default Navbar;
+
