@@ -1,1 +1,163 @@
 @import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    background-color: #000000;
+    color: #ffffff;
+  }
+
+  @media (min-width: 1024px) {
+    html {
+      scroll-padding-top: 6.5rem;
+    }
+  }
+}
+
+.font-script {
+  font-family: "Yellowtail", cursive;
+}
+
+.font-anton {
+  font-family: "Anton", sans-serif;
+}
+
+.font-hand {
+  font-family: "Caveat", cursive;
+}
+
+.font-mont {
+  font-family: "Montserrat", sans-serif;
+}
+
+@keyframes handwriting-draw {
+  0% {
+    stroke-dashoffset: 1400;
+    fill-opacity: 0;
+  }
+  70% {
+    stroke-dashoffset: 0;
+    fill-opacity: 0;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    fill-opacity: 1;
+  }
+}
+
+@keyframes underline-draw {
+  0% {
+    stroke-dashoffset: 520;
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+
+.animate-handwriting {
+  stroke-dasharray: 1400;
+  stroke-dashoffset: 1400;
+  fill-opacity: 0;
+  animation: handwriting-draw 1.9s cubic-bezier(0.37, 0, 0.63, 1) forwards;
+}
+
+.animate-handwriting-delay {
+  stroke-dasharray: 1400;
+  stroke-dashoffset: 1400;
+  fill-opacity: 0;
+  animation: handwriting-draw 1.7s cubic-bezier(0.37, 0, 0.63, 1) 0.55s forwards;
+}
+
+.animate-underline-draw {
+  stroke-dasharray: 520;
+  stroke-dashoffset: 520;
+  opacity: 0;
+  animation: underline-draw 0.8s ease-out 1.45s forwards;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    background-color: #000000;
+    color: #ffffff;
+  }
+
+  @media (min-width: 1024px) {
+    html {
+      scroll-padding-top: 6.5rem;
+    }
+  }
+}
+
+.font-script {
+  font-family: "Yellowtail", cursive;
+}
+
+.font-anton {
+  font-family: "Anton", sans-serif;
+}
+
+.font-hand {
+  font-family: "Caveat", cursive;
+}
+
+.font-mont {
+  font-family: "Montserrat", sans-serif;
+}
+
+@keyframes handwriting-draw {
+  0% {
+    stroke-dashoffset: 1400;
+    fill-opacity: 0;
+  }
+  70% {
+    stroke-dashoffset: 0;
+    fill-opacity: 0;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    fill-opacity: 1;
+  }
+}
+
+@keyframes underline-draw {
+  0% {
+    stroke-dashoffset: 520;
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+
+.animate-handwriting {
+  stroke-dasharray: 1400;
+  stroke-dashoffset: 1400;
+  fill-opacity: 0;
+  animation: handwriting-draw 1.9s cubic-bezier(0.37, 0, 0.63, 1) forwards;
+}
+
+.animate-handwriting-delay {
+  stroke-dasharray: 1400;
+  stroke-dashoffset: 1400;
+  fill-opacity: 0;
+  animation: handwriting-draw 1.7s cubic-bezier(0.37, 0, 0.63, 1) 0.55s forwards;
+}
+
+.animate-underline-draw {
+  stroke-dasharray: 520;
+  stroke-dashoffset: 520;
+  opacity: 0;
+  animation: underline-draw 0.8s ease-out 1.45s forwards;
+}
